@@ -1,0 +1,62 @@
+Requirements Narrative:
+    Allow the users to create accounts
+    Users must be able to create shopping lists
+    Users must be able to edit lists or items in the list
+    Users need to be able to respond to existing shopping lists
+    Users need to be able to interact with others in real time via live chat
+    Moderators must be able to edit, add,delete, lists 
+
+Requirements User Story:
+    As a user, I must should be able to edit shopping lists that I have created in case there was a mistake.
+    As a user, I should be able to delete items in my list
+    As a user, I should be able to change my password if i know my current password
+    As a user, I need the ability to reset my password in case I forget it completely
+    As a user, i need to be able to search for specific items that interest me
+    As a user, i need to be able to access the nearest store 
+
+FUNCTIONAL REQUIREMENTS (what the program should do?)
+    Authentication
+    Administrative functions
+    User functions
+    Registration for new users
+    Creation of threads
+    Creation of responses
+    widgets
+    Profiles
+    Chat user list
+    User/Administrator Analytics
+    access location
+
+USABILITY REQUIREMENTS (what the program should look like?)
+should have different categories for shopping items ( ex. dairy, chips, bathroom suplies)
+users should be able to access items or cart with click when viewing the page
+should be able to view prices 
+should be allowed to view what your location is 
+
+
+RELIABILITY REQUIREMENTS (how reliable the system should be?)
+Updating should not take longer than an hour
+Users can report bugs/issues
+
+
+PERFORMANCE REQUIREMENTS (how efficient should the system be?)
+should be able to recieve and search data in seconds 
+suers should get back their search or item they clicked
+
+
+SUPPORTABILITY REQUIREMENTS (how easy should the be to support?)
+should be allowed to go in and continue working on the code 
+allow new users to know whats going on in case they need to access it
+
+
+DESIGN REQUIREMENTS (design constraints?)
+Home page, User Page, Sign in, Sign up, User Profile, User edit
+My cart
+store items
+Responsive
+    
+
+IMPLEMENTATION REQUIREMENTS (contraints on the way the software is built)
+should be allowed to handle many users
+should be allowed to handle many items
+
