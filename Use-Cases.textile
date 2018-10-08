@@ -1,0 +1,5 @@
+USE CASES:
+User should have a account.
+User should should have a location.
+User should be able to create a shopping list and add items in it.
+User should be able to compare prices between brands.
